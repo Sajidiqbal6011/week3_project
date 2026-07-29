@@ -1,0 +1,15 @@
+{"instruction":"What is the internet's role in cloud computing?","output":"The internet connects users to cloud services, allowing them to access data and applications from anywhere."}
+{"instruction":"Can cloud computing work without the internet?","output":"Most cloud services require an internet connection. Some applications may offer limited offline access after files are downloaded."}
+{"instruction":"Why is cloud computing useful for schools?","output":"Cloud computing allows teachers and students to share learning materials, complete assignments, and collaborate online."}
+{"instruction":"What is the difference between cloud storage and local storage?","output":"Cloud storage saves files on internet servers, while local storage saves files on a computer or other physical device."}
+{"instruction":"Why do businesses back up their cloud data?","output":"Businesses back up cloud data to protect important information from accidental deletion, hardware failure, or cyberattacks."}
+{"instruction":"What should users look for in a cloud provider?","output":"Users should compare security, storage, cost, reliability, performance, and customer support before choosing a cloud provider."}
+{"instruction":"Can cloud computing support online meetings?","output":"Yes. Cloud services allow users to join video meetings, share files, and communicate with team members from different locations."}
+{"instruction":"How does cloud computing help software developers?","output":"Cloud computing provides tools, platforms, and computing resources that help developers build, test, and deploy applications more efficiently."}
+{"instruction":"What is one benefit of using cloud services on mobile devices?","output":"Cloud services allow users to access files, photos, and applications from their mobile devices wherever an internet connection is available."}
+{"instruction":"Why is regular data backup important?","output":"Regular backups help recover important data if files are deleted, damaged, or affected by technical problems."}
+{"instruction":"What is a cloud provider?","output":"A cloud provider is a company that offers cloud computing services such as storage, servers, networking, and software over the internet."}
+{"instruction":"Give three examples of cloud providers.","output":"Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP) are three popular cloud providers."}
+{"instruction":"How does cloud computing improve productivity?","output":"Cloud computing allows people to access files, work together in real time, and use applications from almost anywhere."}
+{"instruction":"Why is cloud computing considered flexible?","output":"Cloud computing is flexible because users can increase or decrease resources based on their changing needs."}
+{"instruction":"Explain cloud computing in one sentence.","output":"Cloud computing is the delivery of computing services over the internet instead of relying only on local computers."}

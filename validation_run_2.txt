@@ -1,0 +1,32 @@
+Validation Report
+
+
+Validation Date:
+Week 3
+
+Dataset:
+train_v3.jsonl
+
+Total Examples     : 70
+Empty Instructions : 0
+Empty Outputs      : 0
+Duplicate Questions: 0
+
+Validation Result:
+Passed
+
+Problems Found
+
+• No problems found.
+
+Action Taken
+
+• All issues from the first validation were fixed.
+
+• The dataset was reviewed again.
+
+• The dataset passed all validation checks.
+
+Final Status
+
+The dataset is ready for training and mentor review.

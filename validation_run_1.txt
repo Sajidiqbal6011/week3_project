@@ -1,0 +1,30 @@
+Validation Report
+
+
+Validation Date:
+Week 3
+
+Dataset:
+train_v3.jsonl
+
+Total Examples     : 70
+Empty Instructions : 0
+Empty Outputs      : 1
+Duplicate Questions: 2
+
+Validation Result:
+Failed
+
+Problems Found
+
+• 1 example has an empty output.
+
+• 2 duplicate questions were found.
+
+Action Taken
+
+• Added the missing output.
+
+• Removed duplicate questions.
+
+The dataset was updated and validated again.
